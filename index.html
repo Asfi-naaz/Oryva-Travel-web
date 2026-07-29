@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ORYVA Travels</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+.hero{
+
+background:url("images/hero.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+height:100vh;
+
+position:relative;
+
+}
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:rgba(0,0,0,.55);
+
+}
+
+</style>
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="fixed top-0 left-0 w-full z-50">
+
+<nav class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+<div class="flex items-center gap-3">
+
+<img src="images\logo.png.jpeg"
+
+class="w-16 h-16 rounded-full bg-white p-1">
+
+<div>
+
+<h1 class="text-2xl font-bold text-yellow-500">
+
+ORYVA TRAVELS
+
+</h1>
+
+<p class="text-yellow-400 text-sm">
+
+Safar Karo Befikar
+
+</p>
+
+</div>
+
+</div>
+
+<ul class="hidden lg:flex gap-8 text-yellow-400 font-medium">
+
+<li><a href="#" class="hover:text-yellow-400">Home</a></li>
+
+<li><a href="#about" class="hover:text-yellow-400">About</a></li>
+
+<li><a href="#services" class="hover:text-yellow-400">Services</a></li>
+
+<li><a href="#packages" class="hover:text-yellow-400">Packages</a></li>
+
+<li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+
+</ul>
+
+<div class="hidden lg:block">
+
+<a href="#contact"
+
+class="bg-yellow-500 px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition">
+
+Book Now
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero flex items-center">
+
+<div class="relative z-10 max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+
+<div>
+
+<h2 class="text-yellow-400 uppercase tracking-[4px] font-semibold mb-4">
+
+<!-- Domestic • International • Leisure • Business -->
+
+</h2>
+
+<h1 class="text-5xl lg:text-7xl font-extrabold text-white leading-tight">
+
+Explore The World
+
+With
+
+<span class="text-yellow-400">
+
+ORYVA TRAVELS
+
+</span>
+
+</h1>
+
+<p class="text-gray-200 mt-8 text-lg leading-8">
+
+Book Flights, Hotels, Visa, Passport, Umrah, Hajj,
+
+Holiday Packages, Group Tours, Cab Rental and
+
+International Trips at affordable prices.
+
+</p>
+
+<div class="mt-10 flex flex-wrap gap-5">
+
+<a href="#packages"
+
+class="bg-yellow-500 hover:bg-yellow-400 px-8 py-4 rounded-full font-bold">
+
+Explore Packages
+
+</a>
+
+<a href="#contact"
+
+class="border-2 border-white text-white px-8 py-4 rounded-full hover:bg-white hover:text-black transition">
+
+Contact Us
+
+</a>
+
+</div>
+
+<div class="grid grid-cols-3 gap-6 mt-14">
+
+<div>
+
+<h3 class="text-4xl font-bold text-yellow-400">
+
+500+
+
+</h3>
+
+<p class="text-white">
+
+Happy Clients
+
+</p>
+
+</div>
+
+<div>
+
+<h3 class="text-4xl font-bold text-yellow-400">
+
+50+
+
+</h3>
+
+<p class="text-white">
+
+Destinations
+
+</p>
+
+</div>
+
+<div>
+
+<h3 class="text-4xl font-bold text-yellow-400">
+
+24/7
+
+</h3>
+
+<p class="text-white">
+
+Support
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT SIDE CARD -->
+
+<div class="relative">
+
+<div class="bg-white rounded-3xl shadow-2xl p-8">
+
+<img src="images\logo.png.jpeg"
+
+class="w-36 mx-auto mb-6">
+
+<h2 class="text-3xl font-bold text-center">
+
+ORYVA TRAVELS
+
+</h2>
+
+<p class="text-center mt-2 text-gray-500">
+
+Har Manzil Humare Saath
+
+</p>
+
+<div class="mt-8 space-y-4">
+
+<div class="flex justify-between">
+
+<span>✈ Flight Booking</span>
+
+<span>✔</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span>🏨 Hotel Booking</span>
+
+<span>✔</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span>🛂 Visa Service</span>
+
+<span>✔</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span>🕋 Umrah / Hajj</span>
+
+<span>✔</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span>🚖 Cab Rental</span>
+
+<span>✔</span>
+
+</div>
+
+</div>
+
+<a href="#contact"
+
+class="mt-8 block bg-yellow-500 text-center py-4 rounded-xl font-bold">
+
+Get Best Discount
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
+    
+    <div>
+    
+    <img src="images\about.jpg.jpeg"
+    class="rounded-3xl shadow-2xl w-full h-[500px] object-cover">
+    
+    </div>
+    
+    <div>
+    
+    <span class="text-yellow-500 font-semibold uppercase tracking-[3px]">
+    About ORYVA Travels
+    </span>
+    
+    <h2 class="text-5xl font-bold mt-4">
+    
+    Your Trusted Travel Partner
+    
+    </h2>
+    
+    <p class="mt-8 text-gray-600 leading-8">
+    
+    ORYVA Travels provides complete travel solutions under one roof.
+    From Flight Booking, Train Tickets, Hotel Reservations,
+    Passport & Visa Assistance to Umrah, Hajj and International
+    Holiday Packages, we ensure every journey is smooth,
+    comfortable and affordable.
+    
+    </p>
+    
+    <div class="grid grid-cols-2 gap-6 mt-10">
+    
+    <div class="bg-yellow-50 rounded-2xl p-6">
+    
+    <h3 class="font-bold text-xl">
+    
+    ✔ Trusted Agency
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Reliable & Professional Services
+    
+    </p>
+    
+    </div>
+    
+    <div class="bg-yellow-50 rounded-2xl p-6">
+    
+    <h3 class="font-bold text-xl">
+    
+    ✔ Affordable Prices
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Best Deals Every Time
+    
+    </p>
+    
+    </div>
+    
+    <div class="bg-yellow-50 rounded-2xl p-6">
+    
+    <h3 class="font-bold text-xl">
+    
+    ✔ 24/7 Support
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Always Available
+    
+    </p>
+    
+    </div>
+    
+    <div class="bg-yellow-50 rounded-2xl p-6">
+    
+    <h3 class="font-bold text-xl">
+    
+    ✔ Secure Booking
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Fast & Safe Process
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <!-- ================= SERVICES ================= -->
+    
+    <section id="services" class="py-24 bg-gray-100">
+    
+    <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="text-center">
+    
+    <span class="text-yellow-500 uppercase font-semibold">
+    
+    Our Services
+    
+    </span>
+    
+    <h2 class="text-5xl font-bold mt-3">
+    
+    Everything You Need For Travel
+    
+    </h2>
+    
+    <p class="text-gray-600 mt-4">
+    
+    Complete Travel Solutions Under One Roof
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+    
+    <!-- CARD -->
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">✈</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Flight Booking
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Domestic & International Flights
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🚆</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Train Booking
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Easy Railway Reservations
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🚌</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Bus Booking
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Luxury & Sleeper Buses
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🏨</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Hotel Booking
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Premium Hotel Deals
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🛂</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Visa Assistance
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Fast Visa Processing
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">📘</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Passport Service
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    New & Renewal Passport
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🕋</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Umrah & Hajj
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Complete Religious Tours
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🌍</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Holiday Packages
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Domestic & International
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🚕
+    
+    </div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Cab Rental
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Airport Pickup & Local Tour
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">🛡</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Travel Insurance
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Safe & Secure Journey
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">👨‍👩‍👧‍👦</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Group Tours
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Family & Corporate Trips
+    
+    </p>
+    
+    </div>
+    
+    
+    
+    <div class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-3 transition">
+    
+    <div class="text-5xl">💼</div>
+    
+    <h3 class="text-2xl font-bold mt-5">
+    
+    Corporate Travel
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-3">
+    
+    Business Travel Management
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+
+    <!-- ================= POPULAR PACKAGES ================= -->
+
+<section id="packages" class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="text-center">
+    
+    <span class="text-yellow-500 uppercase font-semibold tracking-widest">
+    
+    Popular Tour Packages
+    
+    </span>
+    
+    <h2 class="text-5xl font-bold mt-3">
+    
+    Explore Amazing Destinations
+    
+    </h2>
+    
+    <p class="text-gray-500 mt-5">
+    
+    Choose your dream destination with ORYVA Travels.
+    
+    </p>
+    
+    </div>
+    
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10 mt-16">
+    
+    <!-- Kashmir -->
+    
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition duration-300">
+    
+    <img src="images\kashmir.jpg.avif"
+    class="h-72 w-full object-cover">
+    
+    <div class="p-7">
+    
+    <h3 class="text-3xl font-bold">
+    
+    🏔 Kashmir
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-4">
+    
+    Heaven on Earth with beautiful valleys, lakes and mountains.
+    
+    </p>
+    
+    <div class="flex justify-between mt-8">
+    
+    <span class="font-bold text-yellow-600 text-xl">
+    
+    4N / 5D
+    
+    </span>
+    
+    <a href="#contact"
+    
+    class="bg-yellow-500 px-5 py-2 rounded-full font-semibold hover:bg-yellow-400">
+    
+    Book Now
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    
+    
+    <!-- Goa -->
+    
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+    
+    <img src="images\goa.jpg"
+    class="h-72 w-full object-cover">
+    
+    <div class="p-7">
+    
+    <h3 class="text-3xl font-bold">
+    
+    🏖 Goa
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-4">
+    
+    Enjoy beaches, nightlife and luxury resorts.
+    
+    </p>
+    
+    <div class="flex justify-between mt-8">
+    
+    <span class="font-bold text-yellow-600 text-xl">
+    
+    3N / 4D
+    
+    </span>
+    
+    <a href="#contact"
+    
+    class="bg-yellow-500 px-5 py-2 rounded-full font-semibold">
+    
+    Book Now
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    
+    
+    <!-- Kerala -->
+    
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+    
+    <img src="images\kerla.jpg"
+    class="h-72 w-full object-cover">
+    
+    <div class="p-7">
+    
+    <h3 class="text-3xl font-bold">
+    
+    🌴 Kerala
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-4">
+    
+    Backwaters, Houseboats & Nature.
+    
+    </p>
+    
+    <div class="flex justify-between mt-8">
+    
+    <span class="font-bold text-yellow-600 text-xl">
+    
+    5N / 6D
+    
+    </span>
+    
+    <a href="#contact"
+    
+    class="bg-yellow-500 px-5 py-2 rounded-full font-semibold">
+    
+    Book Now
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    
+    
+    <!-- Dubai -->
+    
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+    
+    <img src="images\dubai.jpg"
+    class="h-72 w-full object-cover">
+    
+    <div class="p-7">
+    
+    <h3 class="text-3xl font-bold">
+    
+    🏙 Dubai
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-4">
+    
+    Luxury shopping, Burj Khalifa & Desert Safari.
+    
+    </p>
+    
+    <div class="flex justify-between mt-8">
+    
+    <span class="font-bold text-yellow-600 text-xl">
+    
+    5N / 6D
+    
+    </span>
+    
+    <a href="#contact"
+    
+    class="bg-yellow-500 px-5 py-2 rounded-full font-semibold">
+    
+    Book Now
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    
+    
+    <!-- Thailand -->
+    
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+    
+    <img src="images/thailand.jpg"
+    class="h-72 w-full object-cover">
+    
+    <div class="p-7">
+    
+    <h3 class="text-3xl font-bold">
+    
+    🌊 Thailand
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-4">
+    
+    Pattaya, Phuket & Bangkok Tour.
+    
+    </p>
+    
+    <div class="flex justify-between mt-8">
+    
+    <span class="font-bold text-yellow-600 text-xl">
+    
+    4N / 5D
+    
+    </span>
+    
+    <a href="#contact"
+    
+    class="bg-yellow-500 px-5 py-2 rounded-full font-semibold">
+    
+    Book Now
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    
+    
+    <!-- Bali -->
+    
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+    
+    <img src="images\bali.jpg"
+    class="h-72 w-full object-cover">
+    
+    <div class="p-7">
+    
+    <h3 class="text-3xl font-bold">
+    
+    🌺 Bali
+    
+    </h3>
+    
+    <p class="text-gray-500 mt-4">
+    
+    Romantic Beaches & Luxury Villas.
+    
+    </p>
+    
+    <div class="flex justify-between mt-8">
+    
+    <span class="font-bold text-yellow-600 text-xl">
+    
+    5N / 6D
+    
+    </span>
+    
+    <a href="#contact"
+    
+    class="bg-yellow-500 px-5 py-2 rounded-full font-semibold">
+    
+    Book Now
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <!-- ================= WHY CHOOSE US ================= -->
+    
+    <section class="py-24 bg-yellow-500">
+    
+    <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="grid lg:grid-cols-4 gap-10 text-center text-white">
+    
+    <div>
+    
+    <h2 class="text-5xl font-bold">
+    
+    1000+
+    
+    </h2>
+    
+    <p class="mt-4 text-xl">
+    
+    Happy Customers
+    
+    </p>
+    
+    </div>
+    
+    <div>
+    
+    <h2 class="text-5xl font-bold">
+    
+    50+
+    
+    </h2>
+    
+    <p class="mt-4 text-xl">
+    
+    Destinations
+    
+    </p>
+    
+    </div>
+    
+    <div>
+    
+    <h2 class="text-5xl font-bold">
+    
+    24/7
+    
+    </h2>
+    
+    <p class="mt-4 text-xl">
+    
+    Customer Support
+    
+    </p>
+    
+    </div>
+    
+    <div>
+    
+    <h2 class="text-5xl font-bold">
+    
+    10+
+    
+    </h2>
+    
+    <p class="mt-4 text-xl">
+    
+    Years Experience
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact" class="py-24 bg-gray-100">
+
+    <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="text-center mb-16">
+    
+    <span class="text-yellow-500 uppercase font-semibold tracking-widest">
+    Contact Us
+    </span>
+    
+    <h2 class="text-5xl font-bold mt-3">
+    Plan Your Next Journey
+    </h2>
+    
+    <p class="text-gray-500 mt-4">
+    We're here to help you with your dream vacation.
+    </p>
+    
+    </div>
+    
+    <div class="grid lg:grid-cols-2 gap-10">
+    
+    <!-- Contact Info -->
+    
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+    
+    <h3 class="text-3xl font-bold mb-8">
+    Get In Touch
+    </h3>
+    
+    <div class="space-y-6">
+    
+    <div class="flex gap-5">
+    <div class="text-3xl">📞</div>
+    <div>
+    <h4 class="font-bold">Phone</h4>
+    <p class="text-gray-500">+91 7978047138</p>
+    <p class="text-gray-500">+91 9315330895</p>
+    <p class="text-gray-500">+91 6203753705</p>
+    </div>
+    </div>
+    
+    <div class="flex gap-5">
+    <div class="text-3xl">📧</div>
+    <div>
+    <h4 class="font-bold">Email</h4>
+    <p class="text-gray-500">info@oryvatravels.com</p>
+    </div>
+    </div>
+    
+    <div class="flex gap-5">
+    <div class="text-3xl">📍</div>
+    <div>
+    <h4 class="font-bold">Office Address</h4>
+    <p class="text-gray-500">
+    Ranchi, Jharkhand, India
+    </p>
+    </div>
+    </div>
+    
+    <div class="flex gap-5">
+    <div class="text-3xl">🕒</div>
+    <div>
+    <h4 class="font-bold">Working Hours</h4>
+    <p class="text-gray-500">
+    Mon - Sat : 9:00 AM - 7:00 PM
+    </p>
+    </div>
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    <!-- Contact Form -->
+    
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+    
+    <h3 class="text-3xl font-bold mb-8">
+    Send Enquiry
+    </h3>
+    
+    <form class="space-y-5">
+    
+    <input
+    type="text"
+    placeholder="Full Name"
+    class="w-full border rounded-xl p-4 outline-none focus:ring-2 focus:ring-yellow-400">
+    
+    <input
+    type="email"
+    placeholder="Email Address"
+    class="w-full border rounded-xl p-4 outline-none focus:ring-2 focus:ring-yellow-400">
+    
+    <input
+    type="tel"
+    placeholder="Phone Number"
+    class="w-full border rounded-xl p-4 outline-none focus:ring-2 focus:ring-yellow-400">
+    
+    <select
+    class="w-full border rounded-xl p-4 outline-none focus:ring-2 focus:ring-yellow-400">
+    
+    <option>Select Service</option>
+    <option>Flight Booking</option>
+    <option>Hotel Booking</option>
+    <option>Visa</option>
+    <option>Holiday Package</option>
+    <option>Umrah</option>
+    
+    </select>
+    
+    <textarea
+    rows="5"
+    placeholder="Your Message"
+    class="w-full border rounded-xl p-4 outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+    
+    <button
+    class="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-4 rounded-xl">
+    
+    Send Enquiry
+    
+    </button>
+    
+    </form>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- ================= MAP ================= -->
+    
+    <section>
+    
+    <iframe
+    src="https://www.google.com/maps?q=Ranchi&output=embed"
+    class="w-full h-[450px]"
+    loading="lazy">
+    </iframe>
+    
+    </section>
+    
+    <!-- ================= FOOTER ================= -->
+    
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+    
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+    
+    <div>
+    
+    <img src="images\logo.png.jpeg" class="w-24 mb-5">
+    
+    <h3 class="text-3xl font-bold">
+    ORYVA Travels
+    </h3>
+    
+    <p class="mt-4 text-gray-400 leading-8">
+    
+    Your trusted travel partner for Domestic,
+    International Tours, Flights, Hotels,
+    Visa, Passport, Umrah & Hajj.
+    
+    </p>
+    
+    </div>
+    
+    <div>
+    
+    <h3 class="text-2xl font-bold mb-6">
+    Quick Links
+    </h3>
+    
+    <ul class="space-y-3 text-gray-400">
+    
+    <li><a href="#">Home</a></li>
+    
+    <li><a href="#about">About</a></li>
+    
+    <li><a href="#services">Services</a></li>
+    
+    <li><a href="#packages">Packages</a></li>
+    
+    <li><a href="#contact">Contact</a></li>
+    
+    </ul>
+    
+    </div>
+    
+    <div>
+    
+    <h3 class="text-2xl font-bold mb-6">
+    Services
+    </h3>
+    
+    <ul class="space-y-3 text-gray-400">
+    
+    <li>Flight Booking</li>
+    
+    <li>Hotel Booking</li>
+    
+    <li>Passport</li>
+    
+    <li>Visa</li>
+    
+    <li>Holiday Packages</li>
+    
+    <li>Cab Rental</li>
+    
+    </ul>
+    
+    </div>
+    
+    <div>
+    
+    <h3 class="text-2xl font-bold mb-6">
+    Follow Us
+    </h3>
+    
+    <div class="flex gap-4 text-3xl">
+    
+    <a href="#">📘</a>
+    
+    <a href="#">📸</a>
+    
+    <a href="#">▶️</a>
+    
+    <a href="#">💬</a>
+    
+    </div>
+    
+    <div class="mt-8">
+    
+    <h4 class="font-semibold mb-3">
+    Scan QR Code
+    </h4>
+    
+    <img
+    src="images\qr.png.jpeg"
+    class="w-36 bg-white p-2 rounded-xl">
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    <div class="border-t border-gray-700 mt-16 pt-8 text-center text-gray-400">
+    
+    © 2026 ORYVA Travels. All Rights Reserved.
+    
+    </div>
+    
+    </footer>
+    
+    <!-- ================= FLOATING BUTTONS ================= -->
+    
+    <a
+    href="https://wa.me/919876543210"
+    class="fixed bottom-6 right-6 bg-green-500 w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition">
+    
+    💬
+    
+    </a>
+    
+    <a
+    href="#"
+    class="fixed bottom-24 right-6 bg-yellow-500 w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-xl hover:scale-110 transition">
+    
+    ⬆
+    
+    </a>
+    
+    </body>
+    
+    </html>
+
+
+    
+        
+
+</body>
+
+</html>
